@@ -18,7 +18,7 @@ import { CraftsmanshipPage } from './pages/projects/CraftsmanshipPage';
 export default function App() {
   return (
     <QualityProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
         <ScrollManager />
         <ScrollProgressBar />
         <div className="min-h-screen bg-[#08090A] text-[#E9E4D9] flex flex-col">
