@@ -1,0 +1,6 @@
+{
+  "name": "Maison Valcour — Haute Horlogerie",
+  "description": "An immersive digital journey into Swiss mechanical watchmaking, interactive 3D calibre architecture, and haute horlogerie craftsmanship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
